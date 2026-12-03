@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms and Conditions</title>
+</head>
+<body>
+
+    <!-- Main Terms and Conditions Container -->
+    <main>
+        <header>
+            <h1>Platform Terms of Service & Privacy Disclaimer</h1>
+            <p>Please review and accept our terms before creating your account.</p>
+        </header>
+
+        <hr>
+
+        <!-- Terms Content Section -->
+        <section>
+            <article>
+                <h2>1. Platform Scope & Marketplace Disclaimer</h2>
+                <p>Our platform operates as a digital intermediary bridging local consumers with independent Small, Medium, and Micro Enterprises (SMMEs) offering local services (including but not limited to catering, cleaning, micro-retail, and maintenance). We facilitate connection, discovery, and booking coordination. We do not directly employ local service providers nor do we own the independent businesses listed.</p>
+
+                <h2>2. Consumer Rights & Transparent Pricing (Consumer Protection Act - CPA)</h2>
+                <p>In accordance with the South African Consumer Protection Act (CPA):</p>
+                <ul>
+                    <li>All listed service fees, delivery quotes, and platform commission charges are disclosed prior to booking confirmation.</li>
+                    <li>Consumers retain the right to clear service expectations, dispute resolution mechanisms, and fair cancellation policies as outlined in each service listing.</li>
+                </ul>
+
+                <h2>3. Data Privacy & Compliance (POPIA & GDPR)</h2>
+                <p>We respect your personal privacy. Under the Protection of Personal Information Act (POPIA) and General Data Protection Regulation (GDPR) principles:</p>
+                <ul>
+                    <li><strong>Data Minimisation:</strong> We collect only essential contact information and operational location parameters necessary to process local service requests.</li>
+                    <li><strong>Usage & Consent:</strong> Your contact details are shared exclusively with the selected SMME provider solely for fulfilling your confirmed service request.</li>
+                    <li><strong>Data Rights:</strong> You reserve the right to request access to, correction of, or permanent deletion of your stored personal profile at any time.</li>
+                </ul>
+
+                <h2>4. Independent Contracting & Employment Status (BCEA Framework)</h2>
+                <p>Under the Basic Conditions of Employment Act (BCEA) framework, all local service providers and task fulfillment partners operate strictly as independent micro-entrepreneurs. Participation on this platform does not constitute an employment relationship, agency, or joint venture between the platform and the listed service providers.</p>
+
+                <h2>5. Limitation of Liability</h2>
+                <p>While we vet registered SMMEs, the platform is not liable for direct operational disputes, property damage, or service delays caused independently by third-party service providers. Disputes may be escalated through our in-app resolution portal.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- Acceptance Form Section -->
+        <footer>
+            <form action="#" method="POST">
+                <p>
+                    <label>
+                        <input type="checkbox" name="accept_terms" required>
+                        I have read, understood, and accept the Terms & Conditions, Privacy Policy (POPIA/GDPR), and CPA disclaimers.
+                    </label>
+                </p>
+                
+                <p>
+                    <button type="button">Decline</button>
+                    <button type="submit">Accept & Continue</button>
+                </p>
+            </form>
+        </footer>
+    </main>
+
+</body>
+</html>
+<link rel="stylesheet" href="style.css">
